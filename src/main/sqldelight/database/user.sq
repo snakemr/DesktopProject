@@ -1,0 +1,10 @@
+--CREATE TABLE user(name TEXT NOT NULL);
+
+--count:
+--SELECT count(*) FROM user;
+
+--paged:
+--SELECT * FROM user ORDER BY name LIMIT :limit OFFSET :offset;
+
+--select:
+--SELECT * FROM user;
